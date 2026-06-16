@@ -1,0 +1,15 @@
+{
+  "name": "v8-embedding",
+  "version": "1.0.0",
+  "description": "V8 — Lightweight Chinese text embedding model (1.65M params, 278 emb/s)",
+  "main": "src/embedding.ts",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "embedding",
+    "chinese",
+    "nlp",
+    "text-embedding",
+    "lightweight"
+  ]
+}
